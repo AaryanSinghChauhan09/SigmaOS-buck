@@ -1,6 +1,6 @@
 ---
 name: sigmaos-buck-maintenance
-description: Maintain SigmaOS-buck (system): SigmaOS integration for Buck2 build system: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-buck (system): SigmaOS integration for Buck2 build system: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-buck Maintenance & Parity Skill
