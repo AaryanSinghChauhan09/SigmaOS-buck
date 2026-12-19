@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-buck2 Component Wiki
+# SigmaOS-buck Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-buck2 provides Buck2 for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS integration for Buck2 build system: package management, config deployment, and CLI helpers
 
-## Principles
-- Single Responsibility
-- SigmaOS-buck2 Abstraction
-- Fail-Fast on SigmaOS-buck2 Initialization Errors
-- Deterministic SigmaOS-buck2 Setup
-- Clear Abstraction Over SigmaOS-buck2 APIs
-- Composition over Inheritance for SigmaOS-buck2 extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-buck2 follows a SigmaOS-buck2 pattern:
-- **SigmaOS-buck2 Core**: Provides SigmaOS-buck2 support, SigmaOS-buck2 management, and SigmaOS-buck2 tracking
-- **Management**: Supports SigmaOS-buck2 management, SigmaOS-buck2 configuration, and SigmaOS-buck2 lifecycle
-- **Tracking**: Supports SigmaOS-buck2 status, SigmaOS-buck2 tracking, and SigmaOS-buck2 lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-buck2 configurations or unsupported SigmaOS-buck2 types
+- **Provides:** app-manager:buck
+- **Maturity:** Implemented
+- **Language:** shell
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-buck2 by given configuration
--  - Register a SigmaOS-buck2 by given name
--  - Get SigmaOS-buck2 status and SigmaOS-buck2 availability
--  - Track SigmaOS-buck2 management and SigmaOS-buck2 tracking
-- Error types for SigmaOS-buck2 failure scenarios or unsupported SigmaOS-buck2 types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-buck2 configuration
-2. **Act**: Execute the code under test (SigmaOS-buck2 init, SigmaOS-buck2 management)
-3. **Assert**: Verify the expected SigmaOS-buck2 results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-buck-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-buck2 initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-buck2 failure scenarios
-- Unit tests provided for SigmaOS-buck2 management and configuration
-- Integration tests for full SigmaOS-buck2 system with actual SigmaOS-buck2 integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-buck2 types
-- Expand SigmaOS-buck2 capabilities (SigmaOS-buck2 features, SigmaOS-buck2 configurations, SigmaOS-buck2 tracking)
-- Add lifecycle features (SigmaOS-buck2 tracking, SigmaOS-buck2 lifecycle, SigmaOS-buck2 propagation)
-- Create integration tests with actual SigmaOS-buck2 systems and SigmaOS-buck2 integration
-- Implement SigmaOS-buck2 persistence and SigmaOS-buck2 state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
