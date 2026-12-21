@@ -4,7 +4,7 @@ SigmaOS integration for Buck2 build system: package management, config deploymen
 
 ## Overview
 
-`SigmaOS-buck` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-buck` — SigmaOS integration for Buck2 build system: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
