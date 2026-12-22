@@ -4,7 +4,7 @@ SigmaOS integration for Buck2 build system: package management, config deploymen
 
 ## Component contract
 
-- **Provides:** app-manager:buck
+- **Provides:** `app-manager:buck`
 - **Maturity:** Implemented
 - **Language:** shell
 
