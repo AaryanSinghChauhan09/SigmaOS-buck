@@ -1,10 +1,10 @@
 # SigmaOS-buck
 
-SigmaOS integration for Buck2 build system: package management, config deployment, and CLI helpers.
+Integration for Buck2 build system: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-buck` — SigmaOS integration for Buck2 build system: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-buck` — Integration for Buck2 build system: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

@@ -1,6 +1,6 @@
 # SigmaOS-buck
 
-- **Description:** SigmaOS integration for Buck2 build system: package management, config deployment, and CLI helpers.
+- **Description:** Integration for Buck2 build system: package management, config deployment, and CLI helpers.
 - **Language:** shell · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC
 - **Tests:** inline/unit tests detected

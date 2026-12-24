@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-buck` code, tests, manifests, or docu
 |-------|-------|
 | **Name** | `SigmaOS-buck` |
 | **Kebab** | `buck` |
-| **Description** | SigmaOS integration for Buck2 build system: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for Buck2 build system: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
